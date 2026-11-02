@@ -15,7 +15,7 @@
 ## ⚙️ Tools:
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,aws,docker,discord&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,vercel,docker,discord&theme=dark" />
 </p>
 
 ## 📦 Databases:
@@ -27,5 +27,5 @@
 ## 🔧 OS:
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=windows,apple,ios&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=windows,apple,ios,linux&theme=dark" />
 </p>
